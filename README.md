@@ -1,70 +1,75 @@
-# Getting Started with Create React App
+Micro-Certification Platform
+A mini-certification engine that allows students to take quizzes, view their results instantly, and download a personalized PDF certificate. This project is a foundational version designed to be later integrated into a larger Learning Management System (LMS).
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+✨ Features
+Quiz Interface: Students can attempt Multiple Choice Questions (MCQs) one by one.
 
-## Available Scripts
+Instant Results: View your score and pass/fail status immediately after submission.
 
-In the project directory, you can run:
+PDF Certificate: A personalized PDF certificate with the student's name, quiz title, and score is automatically generated and is available for download.
 
-### `npm start`
+User Management: Basic user login and registration functionality.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Data Persistence: All quiz data, user information, and results are stored in an SQLite database.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🚀 Technologies
+Frontend:
 
-### `npm test`
+React: A JavaScript library for building user interfaces.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+React Router: For handling navigation between different pages.
 
-### `npm run build`
+Axios: For making API calls to the backend.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Backend:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Node.js: A JavaScript runtime for building the server.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Express.js: A web framework for creating the REST API.
 
-### `npm run eject`
+sqlite3: A serverless, file-based database for storing application data.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+pdfkit: A library for generating PDF documents.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+📦 Getting Started
+Follow these steps to set up and run the project on your local machine.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Prerequisites
+You need to have Node.js and npm installed on your system.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+1. Clone the Repository
+Clone the project from GitHub to your local machine.
 
-## Learn More
+git clone https://github.com/your-username/your-repository-name.git
+cd your-repository-name
+2. Backend Setup
+Navigate to the backend directory, install the dependencies, and set up the database.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+cd backend
+npm install
+The database is a file-based SQLite database. You need to create the tables by running the setup script.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+node setup_sqlite.js
+This will create a database.db file with all the required tables.
 
-### Code Splitting
+3. Frontend Setup
+Open a new terminal window, navigate to the frontend directory, and install the dependencies.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+cd ../frontend
+npm install
+🏃 Running the Application
+You need to run the backend and frontend in separate terminals.
 
-### Analyzing the Bundle Size
+Step 1: Start the Backend
+In the first terminal, navigate to the backend directory and start the server.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+cd backend
+node server.js
+The server will run on http://localhost:5000.
 
-### Making a Progressive Web App
+Step 2: Start the Frontend
+In the second terminal, navigate to the frontend directory and start the React app.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+cd frontend
+npm start
+The application will open in your default browser at http://localhost:3000
